@@ -5,21 +5,37 @@
 	<meta charset="UTF-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 	<link rel="icon" href="favicon.png">
-	<title>q5play</title>
-	<style>
-		html,
-		body {
-			background-color: black;
-			margin: 0;
-			padding: 0;
-			overflow: hidden;
-			overscroll-behavior: none;
-		}
-	</style>
+	<title>Escape Dill The Pickle</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-	<main></main>
+  <div id="menu">
+    <h1>ESCAPE DILL THE PICKLE</h1>
+
+    <input id="playerName" type="text" placeholder="Name" maxlength="12">
+    <p id="error"></p>
+
+        <button id="startBtn">START</button>
+    <button id="leaderBtn">LEADERBOARD</button>
+  </div>
+
+  <div id="leaderboardScreen" class="hidden">
+    <h1>LEADERBOARD</h1>
+    <h2>High Scores</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Score</th>
+          <th>Time</th>
+        </tr>
+      </thead>
+      <tbody id="leaderboardBody"></tbody>
+    </table>
+    <button id="backBtn">BACK</button>
+  </div>
+
+  <main></main>
 
 	<!-- ONLINE LINKS -->
 	<script type="module" src="https://q5js.org/q5.js"></script>
